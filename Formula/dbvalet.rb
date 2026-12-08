@@ -1,25 +1,25 @@
 class Dbvalet < Formula
   desc "Run an AI coding agent with a temporary PostgreSQL login it never sees."
   homepage "https://github.com/dbvalet/dbvalet"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dbvalet/dbvalet/releases/download/v0.1.0/dbvalet-aarch64-apple-darwin.tar.xz"
-      sha256 "5f21b86e5a84f5069998d6386d9d260221d621fc8d34466975ce5c5e1fc47337"
+      url "https://github.com/dbvalet/dbvalet/releases/download/v0.2.0/dbvalet-aarch64-apple-darwin.tar.xz"
+      sha256 "af3a74feea99bec6743bde0844e4dedc607e5a23445bf0a82066105b569b539e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dbvalet/dbvalet/releases/download/v0.1.0/dbvalet-x86_64-apple-darwin.tar.xz"
-      sha256 "e9b638b697ab6657bf9a05891de1fd5888e309b602b8a512c5faab8cad76c009"
+      url "https://github.com/dbvalet/dbvalet/releases/download/v0.2.0/dbvalet-x86_64-apple-darwin.tar.xz"
+      sha256 "2551b8af062e24b5d97e8bda965255a5af3dd743aadebff8a88666119d9b3658"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dbvalet/dbvalet/releases/download/v0.1.0/dbvalet-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2a4ecb8a217764a2f30dbfd35e3ef0d433173720e6174a1f3627239333fdec35"
+      url "https://github.com/dbvalet/dbvalet/releases/download/v0.2.0/dbvalet-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "96a28ee371ea349ced768b83dc8d3e12c02462e431d3994ee1294e46755fcab0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dbvalet/dbvalet/releases/download/v0.1.0/dbvalet-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "064e7130500f69243940aeb8294bd3f504ae8037b225d7819841b74b837b248f"
+      url "https://github.com/dbvalet/dbvalet/releases/download/v0.2.0/dbvalet-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6593fe3fd57806e3593cad9fdaf5ae7186b29bdd367e64b77db7eec88dc56480"
     end
   end
   license "Apache-2.0"
